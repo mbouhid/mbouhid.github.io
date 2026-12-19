@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-PT" data-lang="pt">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Marcio Bouhid — Data &amp; AI Engineer</title>
+	<meta name="description" content="Marcio Bouhid — Data & AI Engineer em Braga, Portugal. Plataformas de IA generativa, dados e aplicações web. / Data & AI Engineer in Braga, Portugal." />
+	<meta property="og:title" content="Marcio Bouhid — Data & AI Engineer" />
+	<meta property="og:description" content="Plataformas de IA generativa, dados e aplicações web. Generative AI platforms, data and web applications." />
+	<meta property="og:url" content="https://mbouhid.github.io/" />
+	<meta name="theme-color" content="#17130f" />
+	<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet" />
+	<link rel="stylesheet" href="styles.css" />
+	<script>
+		// Escolhe a língua antes de pintar a página: ?lang=, depois a escolha guardada, depois o browser
+		(function () {
+			var q = new URLSearchParams(location.search).get('lang');
+			var saved = null;
+			try { saved = localStorage.getItem('lang'); } catch (e) {}
+			var lang = q || saved || ((navigator.language || 'pt').toLowerCase().indexOf('pt') === 0 ? 'pt' : 'en');
+			if (lang !== 'pt' && lang !== 'en') lang = 'pt';
+			document.documentElement.dataset.lang = lang;
+			document.documentElement.lang = lang === 'pt' ? 'pt-PT' : 'en';
+		})();
+	</script>
+</head>
+<body>
+	<div class="glow" aria-hidden="true"></div>
+
+	<header class="topbar glass">
+		<a class="brand" href="#top">MB</a>
+		<nav aria-label="Secções">
+			<a href="#experiencia"><span lang="pt">Experiência</span><span lang="en">Experience</span></a>
+			<a href="#projetos"><span lang="pt">Projetos</span><span lang="en">Projects</span></a>
+			<a href="#competencias"><span lang="pt">Competências</span><span lang="en">Skills</span></a>
+			<a href="#contacto"><span lang="pt">Contacto</span><span lang="en">Contact</span></a>
+		</nav>
+		<button class="lang-toggle" type="button" id="lang-toggle" aria-label="Switch to English">
+			<span lang="pt">EN</span>
+			<span lang="en">PT</span>
+		</button>
+	</header>
+
+	<main id="top">
+		<!-- Apresentação -->
+		<section class="hero">
+			<p class="eyebrow">Braga, Portugal</p>
+			<h1>Marcio Bouhid</h1>
+			<p class="role">Data &amp; AI Engineer</p>
+			<p class="lead" lang="pt">
+				Responsável Técnico na Águas e Energia do Porto. Construo plataformas de IA generativa alojadas
+				na própria infraestrutura, pipelines de dados e aplicações web que tiram processos de negócio
+				das folhas de cálculo. Mais de 20 anos em TI: de servidores Linux e consultoria SAP até à
+				engenharia de dados e IA.
+			</p>
+			<p class="lead" lang="en">
+				Technical Lead at Águas e Energia do Porto, the water and energy utility of Porto, Portugal. I build
+				self-hosted generative AI platforms, data pipelines and web applications that move business
+				processes out of spreadsheets. 20+ years in IT: from Linux servers and SAP consulting to data
+				and AI engineering.
+			</p>
+			<div class="actions">
+				<a class="btn primary" href="#projetos"><span lang="pt">Ver projetos</span><span lang="en">See projects</span></a>
+				<a class="btn" href="https://www.linkedin.com/in/marciobouhid/" rel="noopener">LinkedIn</a>
+				<a class="btn" href="https://github.com/mbouhid" rel="noopener">GitHub</a>
+			</div>
+			<ul class="stats">
+				<li><strong>20+</strong><span lang="pt">anos em TI</span><span lang="en">years in IT</span></li>
+				<li><strong>10</strong><span lang="pt">plataformas e aplicações internas</span><span lang="en">internal platforms and apps</span></li>
+				<li><strong>IA</strong><span lang="pt">local, auditável e governada</span><span lang="en">self-hosted, auditable, governed</span></li>
+			</ul>
+		</section>
+
+		<!-- Experiência -->
+		<section id="experiencia" class="panel glass">
+			<h2><span lang="pt">Experiência</span><span lang="en">Experience</span></h2>
+
+			<ol class="timeline">
+				<li>
+					<div class="when"><span lang="pt">mai 2023 — hoje</span><span lang="en">May 2023 — present</span></div>
+					<div class="what">
+						<h3>Águas e Energia do Porto <span class="where">Porto</span></h3>
+						<p class="job"><span lang="pt">Responsável Técnico</span><span lang="en">Technical Lead</span> <span class="dates"><span lang="pt">jun 2025 — hoje</span><span lang="en">Jun 2025 — present</span></span></p>
+						<ul lang="pt">
+							<li>Defini e implementei a estratégia de IA generativa alojada na própria infraestrutura: gateway de modelos, pesquisa documental com fontes citadas e um assistente multiagente.</li>
+							<li>Desenhei e entreguei aplicações web completas, do levantamento de requisitos à produção, para substituir folhas de cálculo e relatórios estáticos.</li>
+							<li>Criei serviços partilhados de plataforma: autenticação centralizada, portal de acesso único, orquestração de dados e observabilidade.</li>
+							<li>Industrializei o ciclo de desenvolvimento com contentores, testes automatizados, versionamento semântico e auditoria contínua de dependências.</li>
+							<li>Estabeleci a governação do uso de IA no desenvolvimento, com política institucional, agentes supervisionados com aprovação humana e documentação técnica centralizada.</li>
+						</ul>
+						<ul lang="en">
+							<li>Defined and delivered a self-hosted generative AI strategy: a model gateway, document search with cited sources and a multi-agent assistant.</li>
+							<li>Designed and shipped end-to-end web applications, from requirements to production, replacing spreadsheets and static reports.</li>
+							<li>Built shared platform services: centralised authentication, a single access portal, data orchestration and observability.</li>
+							<li>Industrialised the development lifecycle with containers, automated testing, semantic versioning and continuous dependency auditing.</li>
+							<li>Established governance for AI-assisted development: an institutional policy, supervised agents with human approval and centralised technical documentation.</li>
+						</ul>
+						<p class="job"><span lang="pt">Analista de Dados</span><span lang="en">Data Analyst</span> <span class="dates"><span lang="pt">mai 2023 — jun 2025</span><span lang="en">May 2023 — Jun 2025</span></span></p>
+						<p lang="pt">Dashboards em Power BI para apoio à decisão. Análise de consumos, faturação, cobranças e contratos, com hipóteses e indicadores para melhorar a monitorização e o controlo.</p>
+						<p lang="en">Power BI dashboards to support decision-making. Analysis of consumption, billing, collections and contracts, with hypotheses and indicators to improve monitoring and control.</p>
+					</div>
+				</li>
+				<li>
+					<div class="when">2022 — 2024</div>
+					<div class="what">
+						<h3>Comunidade DS <span class="where"><span lang="pt">remoto</span><span lang="en">remote</span></span></h3>
+						<p class="job"><span lang="pt">Cientista de Dados (formação prática)</span><span lang="en">Data Scientist (hands-on training)</span></p>
+						<p lang="pt">Projetos de regressão, classificação e análise em Python, com dados públicos, do problema de negócio ao modelo em produção.</p>
+						<p lang="en">Regression, classification and analysis projects in Python on public data, from the business problem to a model in production.</p>
+					</div>
+				</li>
+				<li>
+					<div class="when">2019 — 2022</div>
+					<div class="what">
+						<h3>Century21 <span class="where">Braga</span></h3>
+						<p class="job"><span lang="pt">Consultor de Negócios</span><span lang="en">Business Consultant</span></p>
+						<p lang="pt">Relatórios, gestão de carteira de clientes em CRM, contratos e apresentação de portefólio a investidores.</p>
+						<p lang="en">Reporting, client portfolio management in CRM, contracts and portfolio presentations to investors.</p>
+					</div>
+				</li>
+				<li>
+					<div class="when">2016 — 2019</div>
+					<div class="what">
+						<h3>PayTalk App <span class="where">Rio de Janeiro</span></h3>
+						<p class="job"><span lang="pt">Coordenador de Desenvolvimento de Projetos</span><span lang="en">Project Development Coordinator</span></p>
+						<p lang="pt">Especificação funcional e testes da app de consultoria online (Android, iOS e web), gestão do projeto e manual do utilizador.</p>
+						<p lang="en">Functional specification and testing of an online consulting app (Android, iOS and web), project management and user manual.</p>
+					</div>
+				</li>
+				<li>
+					<div class="when">2006 — 2014</div>
+					<div class="what">
+						<h3>Sonda IT <span class="where">Rio de Janeiro</span></h3>
+						<p class="job"><span lang="pt">Gerente de Negócios</span><span lang="en">Business Manager</span> <span class="dates">2012 — 2014</span></p>
+						<p class="job"><span lang="pt">Consultor de Projetos Sénior</span><span lang="en">Senior Project Consultant</span> <span class="dates">2009 — 2012</span></p>
+						<p class="job"><span lang="pt">Analista Funcional</span><span lang="en">Functional Analyst</span> <span class="dates">2006 — 2009</span></p>
+						<p lang="pt">Implementação de SAP ERP (módulos fiscais e de comércio externo), do levantamento de requisitos à passagem a produção. Depois, gestão de contratos de suporte (AMS), SLA e indicadores.</p>
+						<p lang="en">SAP ERP implementations (tax and foreign trade modules), from requirements to go-live. Later, management of support contracts (AMS), SLAs and KPIs.</p>
+					</div>
+				</li>
+				<li>
+					<div class="when">2004 — 2005</div>
+					<div class="what">
+						<h3>Acol Consultoria &amp; Sistemas <span class="where">Rio de Janeiro</span></h3>
+						<p class="job"><span lang="pt">Analista de Suporte / Consultor</span><span lang="en">Support Analyst / Consultant</span></p>
+						<p lang="pt">Servidores Linux em alta disponibilidade, hardening de segurança e formação de clientes em Linux.</p>
+						<p lang="en">High-availability Linux servers, security hardening and Linux training for clients.</p>
+					</div>
+				</li>
+			</ol>
+		</section>
+
+		<!-- Projetos profissionais -->
+		<section id="projetos" class="section">
+			<h2><span lang="pt">Projetos na Águas e Energia do Porto</span><span lang="en">Projects at Águas e Energia do Porto</span></h2>
+			<p class="section-lead" lang="pt">Plataformas e aplicações internas. As descrições são genéricas de propósito: não incluem dados, infraestrutura nem pormenores de segurança.</p>
+			<p class="section-lead" lang="en">Internal platforms and applications. The descriptions are deliberately generic: no data, infrastructure or security details.</p>
+
+			<div class="grid">
+				<article class="card">
+					<h3><span lang="pt">Plataforma de IA generativa local</span><span lang="en">Self-hosted generative AI platform</span></h3>
+					<p lang="pt">Gateway de modelos de linguagem partilhado, alojado na própria infraestrutura, e pesquisa documental (RAG) com fonte e versão citadas, acesso por perfil e rasto auditável.</p>
+					<p lang="en">A shared, self-hosted language-model gateway and document search (RAG) with cited source and version, profile-based access and an audit trail.</p>
+					<ul class="tags"><li>LiteLLM</li><li>Ollama</li><li>Qdrant</li><li>FastAPI</li><li>Next.js</li><li>Langfuse</li></ul>
+				</article>
+				<article class="card">
+					<h3><span lang="pt">Assistente corporativo multiagente</span><span lang="en">Multi-agent corporate assistant</span></h3>
+					<p lang="pt">Um router identifica a intenção de cada pergunta e encaminha-a para agentes especializados por área de negócio, com interface de conversa e observabilidade das cadeias de IA.</p>
+					<p lang="en">A router identifies the intent of each question and sends it to specialised agents per business area, with a chat interface and observability of the AI chains.</p>
+					<ul class="tags"><li>LangGraph</li><li>MCP</li><li>A2A</li><li>Qdrant</li><li>React</li></ul>
+				</article>
+				<article class="card">
+					<h3><span lang="pt">Dados operacionais para agentes de IA</span><span lang="en">Governed data access for AI agents</span></h3>
+					<p lang="pt">Servidores MCP só de leitura sobre sistemas operacionais e de clientes, com um control plane de catálogo, políticas de acesso e pedidos de autorização.</p>
+					<p lang="en">Read-only MCP servers over operational and customer systems, with a control plane for catalogue, access policies and authorisation requests.</p>
+					<ul class="tags"><li>MCP</li><li>FastAPI</li><li>PostgreSQL</li><li>Prometheus</li></ul>
+				</article>
+				<article class="card">
+					<h3><span lang="pt">Engenharia de software assistida por IA</span><span lang="en">AI-assisted software engineering</span></h3>
+					<p lang="pt">Política institucional para assistentes de IA, portal de documentação técnica, gestão do portefólio de pedidos e um monitor de projetos com agentes supervisionados e aprovação humana.</p>
+					<p lang="en">An institutional policy for AI assistants, a technical documentation portal, request portfolio management and a project monitor with supervised agents and human approval.</p>
+					<ul class="tags"><li>FastAPI</li><li>React</li><li>Git</li><li>Docker</li></ul>
+				</article>
+				<article class="card">
+					<h3><span lang="pt">Orquestração e dados abertos</span><span lang="en">Data orchestration and open data</span></h3>
+					<p lang="pt">Pipelines diários e incrementais para uma camada analítica, e um serviço que recolhe, trata, pseudonimiza e publica conjuntos de dados abertos.</p>
+					<p lang="en">Daily and incremental pipelines into an analytics layer, and a service that collects, processes, pseudonymises and publishes open datasets.</p>
+					<ul class="tags"><li>Airflow</li><li>PostgreSQL</li><li>SQL Server</li><li>Celery</li></ul>
+				</article>
+				<article class="card">
+					<h3><span lang="pt">Identidade e acesso único</span><span lang="en">Identity and single access portal</span></h3>
+					<p lang="pt">Serviço central de autenticação contra o diretório corporativo, usado pelas aplicações internas, e um portal com catálogo de aplicações por área.</p>
+					<p lang="en">A central authentication service against the corporate directory, used by internal applications, and a portal with an application catalogue per area.</p>
+					<ul class="tags"><li>FastAPI</li><li>LDAP</li><li>Next.js</li><li>PostgreSQL</li></ul>
+				</article>
+				<article class="card">
+					<h3><span lang="pt">Plataforma unificada de alarmes</span><span lang="en">Unified alarm platform</span></h3>
+					<p lang="pt">Agrega, prioriza, reconhece e encaminha alarmes operacionais que antes chegavam por canais diferentes.</p>
+					<p lang="en">Aggregates, prioritises, acknowledges and routes operational alarms that used to arrive through different channels.</p>
+					<ul class="tags"><li>FastAPI</li><li>PostgreSQL</li><li>Next.js</li></ul>
+				</article>
+				<article class="card">
+					<h3><span lang="pt">Observabilidade de servidores e serviços</span><span lang="en">Server and service observability</span></h3>
+					<p lang="pt">Estado dos serviços, previsão de esgotamento de recursos, validade de certificados, logs centralizados e alertas.</p>
+					<p lang="en">Service status, resource exhaustion forecasting, certificate expiry checks, centralised logs and alerts.</p>
+					<ul class="tags"><li>Prometheus</li><li>Grafana</li><li>Loki</li><li>Alertmanager</li></ul>
+				</article>
+				<article class="card">
+					<h3><span lang="pt">Painéis operacionais da rede de água</span><span lang="en">Water network dashboards</span></h3>
+					<p lang="pt">Painéis e APIs de qualidade da água e de exceções operacionais, sem extrações manuais, com testes de interface automatizados.</p>
+					<p lang="en">Water quality and operational exception dashboards and APIs, with no manual extracts and automated interface tests.</p>
+					<ul class="tags"><li>FastAPI</li><li>Next.js</li><li>Playwright</li></ul>
+				</article>
+				<article class="card">
+					<h3><span lang="pt">Ferramentas internas de TI</span><span lang="en">Internal IT tools</span></h3>
+					<p lang="pt">Índice de pesquisa do arquivo documental e aplicação de inventário do parque de equipamentos.</p>
+					<p lang="en">A search index for the document archive and an equipment inventory application.</p>
+					<ul class="tags"><li>Flask</li><li>SQLite FTS5</li><li>SQLAlchemy</li></ul>
+				</article>
+			</div>
+		</section>
+
+		<!-- Projetos pessoais -->
+		<section class="section">
+			<h2><span lang="pt">Projetos pessoais</span><span lang="en">Personal projects</span></h2>
+			<p class="section-lead" lang="pt">Aplicações que uso no dia a dia, alojadas num NAS em casa e instaladas no telemóvel como PWA. O código é privado.</p>
+			<p class="section-lead" lang="en">Apps I use every day, hosted on a home NAS and installed on my phone as PWAs. The code is private.</p>
+
+			<div class="grid">
+				<article class="card">
+					<h3>MBCast</h3>
+					<p lang="pt">Player de áudio para ouvir com o ecrã bloqueado: biblioteca, fila, capítulos e marcadores, velocidade, temporizador de sono e modo offline. Usado por várias pessoas.</p>
+					<p lang="en">An audio player that keeps playing with the screen locked: library, queue, chapters and bookmarks, speed, sleep timer and offline mode. Used by several people.</p>
+					<ul class="tags"><li>FastAPI</li><li>SQLite</li><li>React</li><li>TypeScript</li><li>Docker</li></ul>
+				</article>
+				<article class="card">
+					<h3>Food Away</h3>
+					<p lang="pt">Guia de restaurantes partilhado por um grupo: mapa, filtros, avaliações e notas por pessoa, "perto de mim" e sorteio de onde ir hoje.</p>
+					<p lang="en">A restaurant guide shared by a group: map, filters, ratings and notes per person, "near me" and a random pick for tonight.</p>
+					<ul class="tags"><li>FastAPI</li><li>React</li><li>Leaflet</li><li>Docker</li></ul>
+				</article>
+				<article class="card">
+					<h3>Alfredo</h3>
+					<p lang="pt">Gestor de tarefas em Kanban com swimlanes, gestos de toque, notificações push e uma API com tokens para assistentes de IA. Em construção.</p>
+					<p lang="en">A Kanban task manager with swimlanes, touch gestures, push notifications and a token API for AI assistants. Work in progress.</p>
+					<ul class="tags"><li>SvelteKit</li><li>SQLite</li><li>Web Push</li><li>Docker</li></ul>
+				</article>
+				<article class="card">
+					<h3>Mapa do Porto</h3>
+					<p lang="pt">Mapa da cidade em hexágonos, ao estilo de um jogo de estratégia, para mostrar indicadores de água e energia, com simulações e apresentação guiada. Usa dados fictícios.</p>
+					<p lang="en">A hexagon map of the city in a strategy-game style to show water and energy indicators, with simulations and a guided tour. Uses fictitious data.</p>
+					<ul class="tags"><li>JavaScript</li><li>SVG</li><li>Playwright</li></ul>
+				</article>
+			</div>
+		</section>
+
+		<!-- Competências -->
+		<section id="competencias" class="panel glass">
+			<h2><span lang="pt">Competências</span><span lang="en">Skills</span></h2>
+			<div class="skills">
+				<div>
+					<h3><span lang="pt">IA generativa</span><span lang="en">Generative AI</span></h3>
+					<p>LLM · RAG · <span lang="pt">agentes</span><span lang="en">agents</span> · LangGraph · LangChain · MCP · A2A · LiteLLM · Ollama · Qdrant · Langfuse</p>
+				</div>
+				<div>
+					<h3><span lang="pt">Dados</span><span lang="en">Data</span></h3>
+					<p>Python · SQL · Airflow · PostgreSQL · SQL Server · MongoDB · pandas · Power BI</p>
+				</div>
+				<div>
+					<h3><span lang="pt">Desenvolvimento</span><span lang="en">Development</span></h3>
+					<p>FastAPI · Flask · Next.js · React · SvelteKit · TypeScript · PWA · pytest · Playwright · Vitest</p>
+				</div>
+				<div>
+					<h3><span lang="pt">Plataforma e operações</span><span lang="en">Platform and operations</span></h3>
+					<p>Docker · Linux · Prometheus · Grafana · Loki · LDAP · Git</p>
+				</div>
+				<div>
+					<h3><span lang="pt">Gestão e métodos</span><span lang="en">Management and methods</span></h3>
+					<p><span lang="pt">Liderança técnica · Scrum · PMBOK · desenvolvimento orientado por especificação com IA · SAP ERP</span><span lang="en">Technical leadership · Scrum · PMBOK · spec-driven development with AI · SAP ERP</span></p>
+				</div>
+			</div>
+		</section>
+
+		<!-- Formação -->
+		<section class="section two-cols">
+			<div>
+				<h2><span lang="pt">Formação</span><span lang="en">Education</span></h2>
+				<ul class="plain">
+					<li><strong><span lang="pt">MBA em Gestão Empresarial</span><span lang="en">MBA, Business Management</span></strong><br />Fundação Getulio Vargas · 2009 — 2010</li>
+					<li><strong><span lang="pt">Gestão de Tecnologia da Informação</span><span lang="en">Information Technology Management</span></strong><br />Estácio · 2001 — 2004</li>
+				</ul>
+			</div>
+			<div>
+				<h2><span lang="pt">Certificações</span><span lang="en">Certifications</span></h2>
+				<ul class="plain">
+					<li><strong><span lang="pt">Bootcamp de Engenharia Agêntica</span><span lang="en">Agentic Engineering Bootcamp</span></strong><br />AIDE · 2026</li>
+					<li><strong>Microsoft Power BI <span lang="pt">para Data Science</span><span lang="en">for Data Science</span> v2.0</strong><br />Comunidade DS</li>
+				</ul>
+				<h2 class="sub"><span lang="pt">Idiomas</span><span lang="en">Languages</span></h2>
+				<p><span lang="pt">Português (nativo) · Inglês (profissional)</span><span lang="en">Portuguese (native) · English (professional working)</span></p>
+			</div>
+		</section>
+
+		<!-- Contacto -->
+		<section id="contacto" class="panel glass contact">
+			<h2><span lang="pt">Vamos falar?</span><span lang="en">Let's talk</span></h2>
+			<p lang="pt">Estou disponível para conversar sobre dados, IA generativa e aplicações internas.</p>
+			<p lang="en">Happy to talk about data, generative AI and internal applications.</p>
+			<div class="actions">
+				<a class="btn primary" href="mailto:marciobouhid@gmail.com">marciobouhid@gmail.com</a>
+				<a class="btn" href="https://www.linkedin.com/in/marciobouhid/" rel="noopener">LinkedIn</a>
+				<a class="btn" href="https://github.com/mbouhid" rel="noopener">GitHub</a>
+			</div>
+		</section>
+	</main>
+
+	<footer>
+		<p>© 2026 Marcio Bouhid</p>
+	</footer>
+
+	<script src="main.js"></script>
+</body>
+</html>
